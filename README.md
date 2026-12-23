@@ -13,6 +13,8 @@
 
 **[연구실 둘러보기 ↗](https://yongjin-gil.github.io/)** · [논문 분석 코드](https://github.com/Yongjin-Gil/Cochlear_Duct) · [AI LP 듣기](https://yongjin-gil.github.io/ai-lp/)
 
+📫 gilyongjin98@gmail.com
+
 ## 탐구한 것
 
 ### 달팽이관의 두 영역에서는 어떤 유전자가 함께 발현될까?
